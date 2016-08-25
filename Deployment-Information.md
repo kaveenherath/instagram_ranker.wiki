@@ -6,7 +6,7 @@
 
 * Pull down project 
 
-* In folder do: 
+* In folder do `sh setup.sh` for setup and `sh start.sh` for startup.  OR 
 
        * Install dependencies with mix deps.get
        
