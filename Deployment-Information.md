@@ -2,7 +2,7 @@
 
 * Install Elixir (brew install elixir) 
 
-* Install hex (mix install local.hex) 
+* Install hex (mix local.hex) 
 
 * Pull down project 
 
